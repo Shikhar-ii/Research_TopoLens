@@ -47,6 +47,4 @@ The script creates `TDA_GNN_Study_Results/` beside it. That folder contains the 
 - `TDA_GNN_Synthetic_Study.py` — reproducible experiment.
 - `Topological_Data_Analysis_for_GNNs_Source_and_Pilot.zip` — editable paper source, figures, code, data, and recorded results.
 
-## Next steps
 
-Evaluate the framework on graph datasets with independently defined labels, and compare it with strong motif-count and higher-order graph baselines.
